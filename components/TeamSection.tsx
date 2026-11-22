@@ -5,7 +5,7 @@ import Image from "next/image"
 import { staggerContainer, fadeUp, viewportOnce } from "@/lib/motion"
 
 const founders = [
-  { name: "Hasib", role: "Barber" },
+  { name: "KC7", role: "Barber" },
   { name: "Moeez", role: "Gründer / Barber" },
   { name: "Secil", role: "Meisterin" },
 ]
@@ -62,7 +62,7 @@ export default function TeamSection() {
         >
           <Image
             src="/images/team/opening-day.jpg"
-            alt="KINGSCUT7 Eröffnungstag — Hasib, Moeez und Secil"
+            alt="KINGSCUT7 Eröffnungstag — KC7, Moeez und Secil"
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 1152px"
