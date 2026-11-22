@@ -227,7 +227,7 @@ export default function Reviews() {
               className="text-xs uppercase tracking-widest"
               style={{ fontFamily: "var(--font-ui)", color: "var(--color-text-muted)" }}
             >
-              47 Bewertungen
+              48 Bewertungen
             </span>
           </div>
         </motion.div>

@@ -198,7 +198,7 @@ export default function KingsHero() {
                 className="text-xs uppercase tracking-wider"
                 style={{ fontFamily: "var(--font-ui)", color: "var(--color-text-muted)" }}
               >
-                5,0 · 47 Bewertungen · Google
+                5,0 · 48 Bewertungen · Google
               </span>
             </motion.div>
           </motion.div>
