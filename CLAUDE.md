@@ -35,9 +35,18 @@ Apply these tokens to `tailwind.config.ts` before building anything.
 
 ---
 
-## Step 2: Component Generation — use 21.dev MCP
+## Step 2: Component Generation — shadcn CLI
 
-For every section, use `mcp__magic__21st_magic_component_builder` to generate the initial component. Do NOT write components from scratch.
+The 21st Magic MCP was removed 2026-07-26 (broken — returned `[object Object]`).
+Pull components with the CLI instead of writing them from scratch:
+
+```bash
+npx shadcn@latest add button card dialog input form sheet tabs   # primitives
+npx shadcn@latest add @magicui/marquee @magicui/animated-beam     # MagicUI
+npx shadcn@latest add @react-bits/BlurText-TS-TW                  # React Bits
+```
+
+Then adapt to the brief. Keep the prompt pattern below as the spec you write against:
 
 **Prompt pattern:**
 ```
@@ -47,11 +56,11 @@ Colours: primary [HEX], accent [HEX].
 Font: [heading font] / [body font].
 Key content: [what goes in this section from brief.md].
 Must include: [specific conversion element — CTA, trust signal, etc.].
-Stack: Next.js 14 App Router, Tailwind CSS v4, TypeScript.
+Stack: Next.js 16 App Router, Tailwind CSS v4, TypeScript.
 ```
 
-After generation, use `mcp__magic__21st_magic_component_refiner` to tighten quality.
-Use `mcp__magic__21st_magic_component_inspiration` when you need to explore alternative layouts for a section.
+For alternative layouts, read `../AI Project/awesome-design-md/` or copy-paste from
+HyperUI (hyperui.dev) / SyntaxUI (syntaxui.com). Polish pass: `impeccable` skill.
 
 ---
 
@@ -237,11 +246,10 @@ Before sending preview URL to client:
 - `tailwindcss` v4 — styling
 - `next` v16 — framework
 
-## External tools (MCP, available in Claude Code)
+## External tools
 
-- `mcp__magic__21st_magic_component_builder` — generate components
-- `mcp__magic__21st_magic_component_refiner` — refine components
-- `mcp__magic__21st_magic_component_inspiration` — explore layout alternatives
+- shadcn CLI + `@magicui` / `@react-bits` registries — component source (see Step 2)
+- The 21st Magic MCP is GONE (removed 2026-07-26, was broken). Do not reference it.
 
 ## Skills (available in Claude Code, invoke via Skill tool)
 
